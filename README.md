@@ -115,6 +115,8 @@ cd ../react_inside_laravel_with_antd
 docker compose up -d
 ```
 
+On Windows, `start.cmd` in that folder starts Docker and Vite for both portals at once.
+
 This portal is then at http://localhost:8003. Vite stays outside Docker, so run `npm run dev` in this project as well. The [Admin App's README](https://github.com/mmejaz/react_inside_laravel_with_antd#docker) has the details.
 
 Artisan commands go through the `student` container, for example `docker compose exec student php artisan modules:sync`, run in the Admin App's folder.
